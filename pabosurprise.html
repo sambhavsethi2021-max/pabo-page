@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>For My Bestie 💖</title>
+<style>
+:root{
+  --bg1:#ffdde1; --bg2:#ee9ca7; --pink:#ff69b4; --deep-pink:#ff1493;
+}
+body{
+  margin:0; padding:28px 20px 60px;
+  font-family:"Comic Sans MS", "Segoe UI", Tahoma, sans-serif;
+  background:linear-gradient(135deg,var(--bg1),var(--bg2));
+  color:#222; text-align:center; overflow-x:hidden;
+}
+h1{
+  margin:8px 0 6px; font-size:2.6rem; color:var(--deep-pink);
+  animation:jump 2s infinite;
+}
+@keyframes jump{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.funny-msg{color:#444;font-size:1.15rem;margin-bottom:18px;}
+.letters{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px; max-width:1100px; margin:0 auto 28px;
+}
+.card{
+  background:#fff; border-radius:18px; padding:16px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.15); cursor:pointer;
+  transition:transform .25s, background .25s, box-shadow .25s;
+  overflow:visible;
+}
+.card:hover{ transform:scale(1.05); background:#fff0f8; box-shadow:0 10px 28px rgba(0,0,0,0.18);}
+.card h2{ margin:0; color:var(--pink); font-size:1.2rem; }
+.content{
+  max-height:0; overflow:hidden; transition:max-height .7s ease, padding .45s ease;
+  padding:0 0; text-align:left; margin-top:12px; color:#222;
+  font-size:1rem; line-height:1.7; letter-spacing:0.4px;
+}
+.line{ display:block; opacity:0; transform:translateY(8px); transition: all 0.35s ease; }
+#easter-egg{
+  position:fixed; top:14%; right:4%; font-size:2.5rem; cursor:pointer;
+  opacity:0.5; z-index:999; text-align:center; user-select:none;
+  transition:opacity .2s, transform .2s;
+}
+#easter-egg:hover{opacity:1; transform:scale(1.08);}
+#egg-text{
+  display:none; margin-top:8px; font-size:1.15rem; color:var(--deep-pink);
+  font-weight:700; text-shadow:1px 1px 6px rgba(0,0,0,0.25); transform-origin:center;
+}
+@keyframes pop{0%{transform:scale(.6);opacity:0}50%{transform:scale(1.15);opacity:1}100%{transform:scale(1);opacity:1}}
+.emoji{position:fixed; top:-60px; font-size:2rem; pointer-events:none; z-index:9998; animation:fall linear forwards;}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg); opacity:0}}
+footer{margin-top:28px; color:#fff; background:rgba(0,0,0,0.18); display:inline-block;
+padding:10px 16px; border-radius:12px; font-weight:600; box-shadow:0 6px 14px rgba(0,0,0,0.12);}
+@media(max-width:520px){h1{font-size:2rem;} .letters{gap:14px;}}
+</style>
+</head>
+<body>
+
+<h1>💌 For My Bestie 💌</h1>
+<p class="funny-msg">Warning: opening these letters might cause uncontrollable smiling 😏😂</p>
+
+<div class="letters">
+
+<!-- LETTER 1 -->
+<div class="card" onclick="toggle(1)"><h2>Letter 1</h2>
+  <div id="c1" class="content">
+    <span class="line">You’re the kind of person who makes even boring days sparkle 🌟</span>
+    <span class="line">Your laugh is the type that instantly infects everyone around 😆</span>
+    <span class="line">If sarcasm was a superpower, you’d be the final boss 😂</span>
+    <span class="line">I love how you make drama out of small things just to tease me 🙄</span>
+    <span class="line">Sometimes I think your brain is WiFi—fast but only when it wants to 📶</span>
+    <span class="line">You’re basically Google for my dumbest questions 😜</span>
+    <span class="line">You act like a troublemaker but secretly you’re the sweetest ❤️</span>
+    <span class="line">I don’t know how you tolerate me, but thank you 😂</span>
+    <span class="line">Besties like you are basically limited edition ✨</span>
+    <span class="line">If life was a meme, you’d be the funniest template 🤣</span>
+    <span class="line">And I’ll keep stealing your snacks, sorry not sorry 😏</span>
+  </div>
+</div>
+
+<!-- LETTER 2 -->
+<div class="card" onclick="toggle(2)"><h2>Letter 2</h2>
+  <div id="c2" class="content">
+    <span class="line">Dear Pabo 💖,</span>
+    <span class="line">Remember the first time we talked? Yeah, I knew you were trouble 😏</span>
+    <span class="line">You have this magic of making boring days super fun ✨</span>
+    <span class="line">Sometimes I wonder how you put up with me 😂</span>
+    <span class="line">You always know how to make me smile, even when I’m grumpy 😅</span>
+    <span class="line">I love our random late-night talks 🌙</span>
+    <span class="line">Promise me we’ll never run out of memes and nonsense talks 😎</span>
+    <span class="line">You’re my personal cheerleader and my partner in mischief 🎉</span>
+    <span class="line">I secretly steal your snacks when you’re not looking 🤭</span>
+    <span class="line">Every little thing you do is adorable (don’t let it go to your head 😏)</span>
+    <span class="line">Thanks for being amazing, my Pabo 💖</span>
+  </div>
+</div>
+
+<!-- LETTER 3 -->
+<div class="card" onclick="toggle(3)"><h2>Letter 3</h2>
+  <div id="c3" class="content">
+    <span class="line">Hey you 😏,</span>
+    <span class="line">I was thinking… how did I get so lucky to have you in my life? 💖</span>
+    <span class="line">From crazy laughs to serious talks, you’re always there 🌟</span>
+    <span class="line">I love how you make everything fun, even doing nothing 😂</span>
+    <span class="line">Sometimes I just stare at how awesome you are (don’t blush 😘)</span>
+    <span class="line">I swear, being your bestie is my favorite hobby 💕</span>
+    <span class="line">You’ve got a heart of gold and a mischievous smile 😈</span>
+    <span class="line">Thanks for tolerating my drama and my weirdness 😅</span>
+    <span class="line">We’ve got a bond nobody can understand 🤫</span>
+    <span class="line">Keep being your goofy, cute self 🌸</span>
+    <span class="line">I’ll always have your back, silly Pabo 💖</span>
+  </div>
+</div>
+
+<!-- LETTER 4 -->
+<div class="card" onclick="toggle(4)"><h2>Letter 4</h2>
+  <div id="c4" class="content">
+    <span class="line">My dear Pabo 😘,</span>
+    <span class="line">You make even the dullest days feel like a party 🎉</span>
+    <span class="line">I can’t imagine life without your ridiculous jokes 😂</span>
+    <span class="line">Every time we fight over nonsense, I secretly enjoy it 😏</span>
+    <span class="line">You’ve got this superpower of making me smile instantly 💕</span>
+    <span class="line">I still remember our first inside joke, classic right? 😎</span>
+    <span class="line">You’re cute, crazy, and utterly amazing all at once 🌸</span>
+    <span class="line">Promise me we’ll stay this ridiculous forever 😅</span>
+    <span class="line">Thanks for being my human diary and my goofball partner 🥰</span>
+    <span class="line">You’re basically stuck with me now 😈💖</span>
+    <span class="line">Always your silly bestie 😏</span>
+  </div>
+</div>
+
+<!-- LETTER 5 -->
+<div class="card" onclick="toggle(5)"><h2>Letter 5</h2>
+  <div id="c5" class="content">
+    <span class="line">Pabo 💖,</span>
+    <span class="line">Sometimes I wonder… how did I get such a perfect bestie? 😏</span>
+    <span class="line">Your laughter is literally my favorite sound 😂</span>
+    <span class="line">I love our random talks at odd hours 🌙</span>
+    <span class="line">Even the smallest things you do make my day brighter 💕</span>
+    <span class="line">You’re both cute and trouble in equal measure 😈</span>
+    <span class="line">Thanks for always being there for my nonsense 😅</span>
+    <span class="line">I can’t wait for all the silly adventures coming our way 🎉</span>
+    <span class="line">You’re my Pabo, my partner-in-crime, and my favorite human 😘</span>
+    <span class="line">Let’s make more memories and memes together 🌟</span>
+    <span class="line">Forever yours, silly me 💖</span>
+  </div>
+</div>
+<!-- LETTER 6 -->
+<div class="card" onclick="toggle(6)"><h2>Letter 6</h2>
+  <div id="c6" class="content">
+    <span class="line">Hey Pabo 💖,</span>
+    <span class="line">You always make life feel like a fun adventure 🌟</span>
+    <span class="line">I love your random bursts of energy 😂</span>
+    <span class="line">Even your weirdest jokes are the best 😏</span>
+    <span class="line">Thanks for being my partner-in-crime in all mischiefs 😈</span>
+    <span class="line">You have this magical ability to make me smile every day 💕</span>
+    <span class="line">Our inside jokes are priceless 🤭</span>
+    <span class="line">Sometimes I think we speak our own language 😎</span>
+    <span class="line">Life without you would be boring and sad 😅</span>
+    <span class="line">Keep being your adorable, silly self 🌸</span>
+    <span class="line">Always grateful for you, my Pabo 💖</span>
+  </div>
+</div>
+
+<!-- LETTER 7 -->
+<div class="card" onclick="toggle(7)"><h2>Letter 7</h2>
+  <div id="c7" class="content">
+    <span class="line">Dear Pabo 😘,</span>
+    <span class="line">You’re the best mix of trouble and cuteness 😏</span>
+    <span class="line">I love our late-night random talks 🌙</span>
+    <span class="line">Your laugh is my favorite sound 😂</span>
+    <span class="line">Thanks for always listening to my rants 💕</span>
+    <span class="line">You make everything feel lighter and happier 🌟</span>
+    <span class="line">Our friendship is one of a kind 🤭</span>
+    <span class="line">I love teasing you, don’t pretend you don’t like it 😎</span>
+    <span class="line">You make ordinary days feel magical ✨</span>
+    <span class="line">Promise we’ll keep making memories together 🎉</span>
+    <span class="line">Forever your silly bestie 💖</span>
+  </div>
+</div>
+
+<!-- LETTER 8 -->
+<div class="card" onclick="toggle(8)"><h2>Letter 8</h2>
+  <div id="c8" class="content">
+    <span class="line">Pabo 💖,</span>
+    <span class="line">You’re literally my daily dose of happiness 🌟</span>
+    <span class="line">Even your small gestures brighten my day 💕</span>
+    <span class="line">I love how you tease me endlessly 😏</span>
+    <span class="line">You make even boring moments fun 😂</span>
+    <span class="line">I secretly steal your snacks sometimes 🤭</span>
+    <span class="line">Thanks for tolerating my nonsense 😅</span>
+    <span class="line">I can’t imagine my life without your quirky self 😎</span>
+    <span class="line">You’re my Pabo, my partner-in-fun 🌸</span>
+    <span class="line">Promise to stay ridiculous with me forever 🎉</span>
+    <span class="line">Love you tons 💖</span>
+  </div>
+</div>
+
+<!-- LETTER 9 -->
+<div class="card" onclick="toggle(9)"><h2>Letter 9</h2>
+  <div id="c9" class="content">
+    <span class="line">Hey Pabo 😏,</span>
+    <span class="line">You make ordinary days feel extraordinary ✨</span>
+    <span class="line">I love your mischievous smile 😈</span>
+    <span class="line">Thanks for being my partner-in-crime always 🎉</span>
+    <span class="line">I enjoy every moment we spend together 😂</span>
+    <span class="line">Your laugh is contagious 😆</span>
+    <span class="line">You secretly know how to cheer me up 💕</span>
+    <span class="line">I love our silly talks and random memes 🤭</span>
+    <span class="line">You’re the cutest troublemaker I know 🌸</span>
+    <span class="line">Promise we never grow out of this friendship 😅</span>
+    <span class="line">Forever your silly bestie 💖</span>
+  </div>
+</div>
+
+<!-- LETTER 10 -->
+<div class="card" onclick="toggle(10)"><h2>Letter 10</h2>
+  <div id="c10" class="content">
+    <span class="line">My dearest Pabo 💖,</span>
+    <span class="line">You’re my favorite human on this planet 🌟</span>
+    <span class="line">Thanks for all the laughs and silly moments 😂</span>
+    <span class="line">Even your weird habits make me smile 😏</span>
+    <span class="line">I can’t imagine life without our fun talks 🌙</span>
+    <span class="line">You make every day brighter 💕</span>
+    <span class="line">I love teasing you as much as you tease me 😎</span>
+    <span class="line">Our friendship is priceless 🤭</span>
+    <span class="line">Stay cute, goofy, and amazing 🌸</span>
+    <span class="line">Let’s continue our ridiculous adventures forever 🎉</span>
+    <span class="line">Always your bestie 💖</span>
+  </div>
+</div>
+
+</div> <!-- End letters container -->
+
+<!-- Easter Egg -->
+<div id="easter-egg">🥚
+  <div id="egg-text">I love uu so much ❤️</div>
+</div>
+
+<footer>🌟 End of the page... go drink water you dehydrated potato 🥔💦</footer>
+
+<script>
+const emojis=["🌸","💖","🎀"];
+function emojiConfetti(count=20){
+  for(let i=0;i<count;i++){
+    const d=document.createElement("div");
+    d.className="emoji";
+    d.style.left=Math.random()*100+"vw";
+    d.style.fontSize=(16+Math.random()*36)+"px";
+    d.style.animationDuration=(3+Math.random()*2)+"s";
+    d.textContent=emojis[Math.floor(Math.random()*emojis.length)];
+    document.body.appendChild(d);
+    setTimeout(()=>d.remove(),5200);
+  }
+}
+
+// Animate lines one by one
+function animateLines(container){
+  const lines = container.querySelectorAll(".line");
+  lines.forEach((line,i)=>{
+    line.style.opacity=0;
+    line.style.transform="translateY(8px)";
+    setTimeout(()=>{ line.style.opacity=1; line.style.transform="translateY(0)"; }, i*180);
+  });
+}
+
+// Toggle letter open/close
+function toggle(n){
+  const el=document.getElementById("c"+n);
+  const isOpen=el.classList.contains("open");
+
+  // Close all other letters
+  document.querySelectorAll(".content.open").forEach(x=>{
+    x.style.maxHeight=null;
+    x.classList.remove("open");
+  });
+
+  if(!isOpen){
+    el.classList.add("open");
+    el.style.maxHeight = el.scrollHeight + "px";
+    animateLines(el);
+    emojiConfetti(20);
+  } else {
+    el.style.maxHeight=null;
+    el.classList.remove("open");
+  }
+}
+
+// Easter Egg
+const egg=document.getElementById("easter-egg");
+const eggText=document.getElementById("egg-text");
+egg.addEventListener("mouseenter",()=>egg.style.opacity="1");
+egg.addEventListener("mouseleave",()=>egg.style.opacity="0.5");
+egg.addEventListener("click",()=>{
+  if(eggText.style.display==="block"){eggText.style.display="none";}
+  else{eggText.style.display="block"; eggText.style.animation="pop .45s ease";
+       setTimeout(()=>{eggText.style.display="none"},5000);}
+});
+
+window.addEventListener("load",()=>{setTimeout(()=>emojiConfetti(22),350);});
+</script>
+
+</body>
+</html>
